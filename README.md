@@ -1,3 +1,5 @@
+11218112俞思帆、11218109薛妤芸
+
 # Face Recognition Using ANN
 
 ## Project Description
